@@ -1,6 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:firebase_core/firebase_core.dart';
+import 'cadastro_animal_screen.dart';
 
-void main() {
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Firebase.initializeApp();
   runApp(const MyTagsApp());
 }
 
@@ -92,7 +96,10 @@ class HomeScreen extends StatelessWidget {
             
             OutlinedButton.icon(
               onPressed: () {
-                
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => const CadastroAnimalScreen()),
+                );
               },
               style: OutlinedButton.styleFrom(
                 padding: const EdgeInsets.symmetric(vertical: 16),
