@@ -9,10 +9,14 @@
       "dependencies": [
         "cloud_firestore",
         "cupertino_icons",
+<<<<<<< HEAD
         "firebase_auth",
         "firebase_core",
         "flutter",
         "google_sign_in",
+=======
+        "flutter",
+>>>>>>> d42f0f12a4d5ffb17faab8d9d565bb7df3ff0d1f
         "nfc_manager"
       ],
       "devDependencies": [
@@ -46,6 +50,7 @@
       ]
     },
     {
+<<<<<<< HEAD
       "name": "google_sign_in",
       "version": "7.2.0",
       "dependencies": [
@@ -92,6 +97,8 @@
       ]
     },
     {
+=======
+>>>>>>> d42f0f12a4d5ffb17faab8d9d565bb7df3ff0d1f
       "name": "nfc_manager",
       "version": "3.5.1",
       "dependencies": [

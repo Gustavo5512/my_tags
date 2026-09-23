@@ -357,6 +357,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.7.12"
+<<<<<<< HEAD
   typed_data:
     dependency: transitive
     description:
@@ -365,6 +366,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.4.0"
+=======
+>>>>>>> d42f0f12a4d5ffb17faab8d9d565bb7df3ff0d1f
   vector_math:
     dependency: transitive
     description:

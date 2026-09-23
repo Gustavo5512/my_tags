@@ -105,7 +105,7 @@
     },
     {
       "name": "flutter",
-      "rootUri": "file:///C:/src/flutter/packages/flutter",
+      "rootUri": "file:///C:/Users/Gustavo%20Henrique/Documents/flutter/packages/flutter",
       "packageUri": "lib/",
       "languageVersion": "3.11"
     },
@@ -117,9 +117,10 @@
     },
     {
       "name": "flutter_test",
-      "rootUri": "file:///C:/src/flutter/packages/flutter_test",
+      "rootUri": "file:///C:/Users/Gustavo%20Henrique/Documents/flutter/packages/flutter_test",
       "packageUri": "lib/",
       "languageVersion": "3.11"
+<<<<<<< HEAD
     },
     {
       "name": "flutter_web_plugins",
@@ -162,6 +163,8 @@
       "rootUri": "file:///C:/Users/Gustavo%20Henrique/AppData/Local/Pub/Cache/hosted/pub.dev/google_sign_in_web-1.1.3",
       "packageUri": "lib/",
       "languageVersion": "3.9"
+=======
+>>>>>>> d42f0f12a4d5ffb17faab8d9d565bb7df3ff0d1f
     },
     {
       "name": "http",
@@ -237,7 +240,7 @@
     },
     {
       "name": "sky_engine",
-      "rootUri": "file:///C:/src/flutter/bin/cache/pkg/sky_engine",
+      "rootUri": "file:///C:/Users/Gustavo%20Henrique/Documents/flutter/bin/cache/pkg/sky_engine",
       "packageUri": "lib/",
       "languageVersion": "3.11"
     },
@@ -276,12 +279,15 @@
       "rootUri": "file:///C:/Users/Gustavo%20Henrique/AppData/Local/Pub/Cache/hosted/pub.dev/test_api-0.7.12",
       "packageUri": "lib/",
       "languageVersion": "3.10"
+<<<<<<< HEAD
     },
     {
       "name": "typed_data",
       "rootUri": "file:///C:/Users/Gustavo%20Henrique/AppData/Local/Pub/Cache/hosted/pub.dev/typed_data-1.4.0",
       "packageUri": "lib/",
       "languageVersion": "3.5"
+=======
+>>>>>>> d42f0f12a4d5ffb17faab8d9d565bb7df3ff0d1f
     },
     {
       "name": "vector_math",
@@ -310,7 +316,11 @@
   ],
   "generator": "pub",
   "generatorVersion": "3.13.2",
+<<<<<<< HEAD
   "flutterRoot": "file:///C:/src/flutter",
+=======
+  "flutterRoot": "file:///C:/Users/Gustavo%20Henrique/Documents/flutter",
+>>>>>>> d42f0f12a4d5ffb17faab8d9d565bb7df3ff0d1f
   "flutterVersion": "3.47.2",
   "pubCache": "file:///C:/Users/Gustavo%20Henrique/AppData/Local/Pub/Cache"
 }

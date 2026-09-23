@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
+<<<<<<< HEAD
 import 'package:firebase_core/firebase_core.dart';
+=======
+>>>>>>> d42f0f12a4d5ffb17faab8d9d565bb7df3ff0d1f
 import 'cadastro_animal_screen.dart';
 
 void main() async {
